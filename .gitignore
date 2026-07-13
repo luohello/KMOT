@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.env
+.venv/
+venv/
+env/
+
+# Personal ledger and exported bill data
+*.xlsx
+*.xls
+*.csv
+!examples/**/*.csv
+!examples/**/*.xlsx
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
